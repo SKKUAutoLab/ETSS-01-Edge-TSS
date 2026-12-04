@@ -36,10 +36,11 @@ Current modules of project:
 - [ETSS-02-VehicleDetTrack](https://github.com/SKKU-AutoLab-VSW/ETSS-02-VehicleDetTrack)
 - [ETSS-03-Lane](https://github.com/SKKU-AutoLab-VSW/ETSS-03-LaneDet)
 - [ETSS-04-SpeedEst](https://github.com/SKKU-AutoLab-VSW/ETSS-04-SpeedEst)
-- .
-- .
+- [ETSS-03-LaneDet](https://github.com/SKKUAutoLab/ETSS-03-LaneDet)
+- [ETSS-04-SpeedEst](https://github.com/SKKUAutoLab/ETSS-04-SpeedEst)
 - [ETSS-07-ImageEnhance](https://github.com/SKKU-AutoLab-VSW/ETSS-07-ImageEnhance)
 - [ETSS-08-Data](https://github.com/SKKU-AutoLab-VSW/ETSS-08-Data)
+- [ETSS-09-Synthescr](https://github.com/SKKUAutoLab/ETSS-09-Synthescr)
 - [Realistic-Traffic-Surveillance_GeneratedSample](https://github.com/SKKU-AutoLab-VSW/Realistic-Traffic-Surveillance_GeneratedSample)
   
 ## Acknowledgement  
